@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../static/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1449,12 +1449,12 @@ with a few steps.</p>
 <p>By default GoReleaser expects to release the current tag but we can let GitHub
 create one for us during the release.
 To do this set the goreleaser current tag environment variable using changie latest.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">GORELEASER_CURRENT_TAG</span><span class="o">=</span><span class="s2">&quot;</span><span class="k">$(</span>changie<span class="w"> </span>latest<span class="k">)</span><span class="s2">&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">GORELEASER_CURRENT_TAG</span><span class="o">=</span><span class="s2">"</span><span class="k">$(</span>changie<span class="w"> </span>latest<span class="k">)</span><span class="s2">"</span>
 </span></code></pre></div>
 <p>Finally we can run GoReleaser, you will need to add two parameters, release notes and skip validate.
 We need to use skip validate because we skip the git tag.
 If you choose to tag the commit instead you do not need to use this.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>goreleaser<span class="w"> </span>--release-notes<span class="o">=</span><span class="s2">&quot;changes/</span><span class="k">$(</span>changie<span class="w"> </span>latest<span class="k">)</span><span class="s2">&quot;</span><span class="w"> </span>--skip-validate
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>goreleaser<span class="w"> </span>--release-notes<span class="o">=</span><span class="s2">"changes/</span><span class="k">$(</span>changie<span class="w"> </span>latest<span class="k">)</span><span class="s2">"</span><span class="w"> </span>--skip-validate
 </span></code></pre></div>
 <p>If you would like to use the goreleaser github action you can reference <a href="https://github.com/miniscruff/changie/blob/main/.github/workflows/release.yml">release.yaml</a>.</p>
 
@@ -1550,10 +1550,10 @@ If you choose to tag the commit instead you do not need to use this.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "search.suggest", "content.code.copy", "content.code.annotate", "content.action.edit", "content.action.view"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "search.suggest", "content.code.copy", "content.code.annotate", "content.action.edit", "content.action.view"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
